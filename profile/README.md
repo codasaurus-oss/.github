@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/codasaurus-oss/codasaurus/main/assets/logo.svg" alt="Codasaurus" width="96" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codasaurus-oss/codasaurus/main/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/codasaurus-oss/codasaurus/main/assets/logo.svg" alt="Codasaurus" width="160">
+  </picture>
 </p>
 
 <h1 align="center">Codasaurus</h1>
@@ -21,7 +24,7 @@
 | Repository | What it is |
 | --- | --- |
 | [codasaurus](https://github.com/codasaurus-oss/codasaurus) | Review engine, webhook handler, HTTP API, deployment |
-| [codasaurus-frontend](https://github.com/codasaurus-oss/codasaurus-frontend) | Svelte dashboard, built into the server image |
+| [codasaurus-frontend](https://github.com/codasaurus-oss/codasaurus-frontend) | React dashboard, built into the server image |
 | [codasaurus-oss.github.io](https://github.com/codasaurus-oss/codasaurus-oss.github.io) | Documentation site, published at <https://codasaurus-oss.github.io> |
 
 ## Using it
